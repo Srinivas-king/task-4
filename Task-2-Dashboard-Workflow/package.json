@@ -1,0 +1,13 @@
+{
+  "name": "dashboard-workflow",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "ts-node src/dashboard.ts",
+    "build": "tsc",
+    "start": "node dist/dashboard.js"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
